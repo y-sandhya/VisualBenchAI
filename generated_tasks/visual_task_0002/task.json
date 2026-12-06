@@ -1,0 +1,51 @@
+{
+  "task_id": "visual_task_0002",
+  "category": "spatial",
+  "prompt": "Is the circle on the left of the circle?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 342,
+      "y": 394,
+      "size": 44
+    },
+    {
+      "shape": "square",
+      "color": "green",
+      "x": 156,
+      "y": 127,
+      "size": 52
+    },
+    {
+      "shape": "triangle",
+      "color": "red",
+      "x": 164,
+      "y": 270,
+      "size": 41
+    },
+    {
+      "shape": "circle",
+      "color": "purple",
+      "x": 84,
+      "y": 211,
+      "size": 47
+    },
+    {
+      "shape": "triangle",
+      "color": "red",
+      "x": 175,
+      "y": 352,
+      "size": 55
+    },
+    {
+      "shape": "circle",
+      "color": "green",
+      "x": 373,
+      "y": 125,
+      "size": 45
+    }
+  ],
+  "ground_truth": "yes"
+}

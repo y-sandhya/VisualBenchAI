@@ -1,0 +1,44 @@
+{
+  "task_id": "visual_task_0007",
+  "category": "spatial",
+  "prompt": "Is the circle on the left of the square?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "square",
+      "color": "yellow",
+      "x": 444,
+      "y": 231,
+      "size": 42
+    },
+    {
+      "shape": "square",
+      "color": "green",
+      "x": 282,
+      "y": 428,
+      "size": 46
+    },
+    {
+      "shape": "circle",
+      "color": "orange",
+      "x": 74,
+      "y": 243,
+      "size": 56
+    },
+    {
+      "shape": "triangle",
+      "color": "yellow",
+      "x": 289,
+      "y": 190,
+      "size": 39
+    },
+    {
+      "shape": "triangle",
+      "color": "green",
+      "x": 416,
+      "y": 133,
+      "size": 57
+    }
+  ],
+  "ground_truth": "yes"
+}

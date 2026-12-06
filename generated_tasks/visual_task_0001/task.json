@@ -1,0 +1,65 @@
+{
+  "task_id": "visual_task_0001",
+  "category": "spatial",
+  "prompt": "Is the square on the left of the square?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "square",
+      "color": "yellow",
+      "x": 158,
+      "y": 241,
+      "size": 39
+    },
+    {
+      "shape": "square",
+      "color": "orange",
+      "x": 70,
+      "y": 226,
+      "size": 55
+    },
+    {
+      "shape": "triangle",
+      "color": "blue",
+      "x": 339,
+      "y": 441,
+      "size": 55
+    },
+    {
+      "shape": "triangle",
+      "color": "orange",
+      "x": 234,
+      "y": 332,
+      "size": 40
+    },
+    {
+      "shape": "triangle",
+      "color": "green",
+      "x": 73,
+      "y": 326,
+      "size": 38
+    },
+    {
+      "shape": "square",
+      "color": "blue",
+      "x": 422,
+      "y": 417,
+      "size": 42
+    },
+    {
+      "shape": "triangle",
+      "color": "yellow",
+      "x": 323,
+      "y": 335,
+      "size": 51
+    },
+    {
+      "shape": "triangle",
+      "color": "red",
+      "x": 317,
+      "y": 130,
+      "size": 58
+    }
+  ],
+  "ground_truth": "yes"
+}

@@ -1,0 +1,65 @@
+{
+  "task_id": "visual_task_0008",
+  "category": "count",
+  "prompt": "How many triangles are in the image?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "triangle",
+      "color": "yellow",
+      "x": 375,
+      "y": 345,
+      "size": 53
+    },
+    {
+      "shape": "triangle",
+      "color": "green",
+      "x": 116,
+      "y": 127,
+      "size": 38
+    },
+    {
+      "shape": "square",
+      "color": "blue",
+      "x": 111,
+      "y": 289,
+      "size": 52
+    },
+    {
+      "shape": "circle",
+      "color": "purple",
+      "x": 397,
+      "y": 86,
+      "size": 53
+    },
+    {
+      "shape": "triangle",
+      "color": "orange",
+      "x": 320,
+      "y": 183,
+      "size": 46
+    },
+    {
+      "shape": "circle",
+      "color": "yellow",
+      "x": 371,
+      "y": 267,
+      "size": 51
+    },
+    {
+      "shape": "square",
+      "color": "blue",
+      "x": 170,
+      "y": 85,
+      "size": 43
+    },
+    {
+      "shape": "square",
+      "color": "red",
+      "x": 193,
+      "y": 426,
+      "size": 56
+    }
+  ],
+  "ground_truth": 3
+}
