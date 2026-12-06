@@ -1,0 +1,65 @@
+{
+  "task_id": "visual_task_0070",
+  "category": "spatial",
+  "prompt": "Is the green circle to the left of the blue square?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "circle",
+      "color": "blue",
+      "x": 334,
+      "y": 205,
+      "size": 43
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 193,
+      "y": 309,
+      "size": 58
+    },
+    {
+      "shape": "circle",
+      "color": "red",
+      "x": 353,
+      "y": 311,
+      "size": 43
+    },
+    {
+      "shape": "square",
+      "color": "blue",
+      "x": 256,
+      "y": 284,
+      "size": 44
+    },
+    {
+      "shape": "circle",
+      "color": "red",
+      "x": 336,
+      "y": 431,
+      "size": 58
+    },
+    {
+      "shape": "circle",
+      "color": "yellow",
+      "x": 373,
+      "y": 88,
+      "size": 56
+    },
+    {
+      "shape": "square",
+      "color": "yellow",
+      "x": 86,
+      "y": 363,
+      "size": 52
+    },
+    {
+      "shape": "circle",
+      "color": "green",
+      "x": 76,
+      "y": 134,
+      "size": 45
+    }
+  ],
+  "ground_truth": "yes"
+}

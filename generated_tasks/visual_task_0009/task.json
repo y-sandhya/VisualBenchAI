@@ -1,7 +1,7 @@
 {
   "task_id": "visual_task_0009",
   "category": "spatial",
-  "prompt": "Is the circle on the left of the square?",
+  "prompt": "Is the red triangle to the left of the green square?",
   "image": "image.png",
   "objects": [
     {

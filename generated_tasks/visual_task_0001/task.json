@@ -1,7 +1,7 @@
 {
   "task_id": "visual_task_0001",
   "category": "spatial",
-  "prompt": "Is the square on the left of the square?",
+  "prompt": "Is the blue square to the left of the green triangle?",
   "image": "image.png",
   "objects": [
     {
@@ -61,5 +61,5 @@
       "size": 58
     }
   ],
-  "ground_truth": "yes"
+  "ground_truth": "no"
 }

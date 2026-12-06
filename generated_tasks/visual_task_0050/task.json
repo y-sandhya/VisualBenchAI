@@ -1,0 +1,44 @@
+{
+  "task_id": "visual_task_0050",
+  "category": "spatial",
+  "prompt": "Is the green square to the left of the purple circle?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "square",
+      "color": "green",
+      "x": 174,
+      "y": 438,
+      "size": 39
+    },
+    {
+      "shape": "circle",
+      "color": "orange",
+      "x": 409,
+      "y": 249,
+      "size": 39
+    },
+    {
+      "shape": "circle",
+      "color": "purple",
+      "x": 311,
+      "y": 385,
+      "size": 41
+    },
+    {
+      "shape": "triangle",
+      "color": "orange",
+      "x": 388,
+      "y": 439,
+      "size": 41
+    },
+    {
+      "shape": "triangle",
+      "color": "orange",
+      "x": 166,
+      "y": 174,
+      "size": 41
+    }
+  ],
+  "ground_truth": "yes"
+}

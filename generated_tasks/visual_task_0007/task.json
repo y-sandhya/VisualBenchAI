@@ -1,7 +1,7 @@
 {
   "task_id": "visual_task_0007",
   "category": "spatial",
-  "prompt": "Is the circle on the left of the square?",
+  "prompt": "Is the yellow square to the left of the orange circle?",
   "image": "image.png",
   "objects": [
     {
@@ -40,5 +40,5 @@
       "size": 57
     }
   ],
-  "ground_truth": "yes"
+  "ground_truth": "no"
 }

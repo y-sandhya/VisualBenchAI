@@ -1,0 +1,22 @@
+schema_version = "1.3"
+
+[task]
+name = "visualbench-ai/visual-task-0062"
+description = "Synthetic visual reasoning: shape"
+keywords = ["visual-reasoning", "shape", "image-understanding"]
+
+[metadata]
+difficulty = "easy"
+category = "vision"
+tags = ["synthetic", "visual-question-answering"]
+
+[verifier]
+timeout_sec = 30.0
+
+[agent]
+timeout_sec = 120.0
+
+[environment]
+build_timeout_sec = 120.0
+cpus = 1
+memory_mb = 1024

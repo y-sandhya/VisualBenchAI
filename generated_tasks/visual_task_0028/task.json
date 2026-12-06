@@ -1,0 +1,44 @@
+{
+  "task_id": "visual_task_0028",
+  "category": "shape",
+  "prompt": "What color is one of the squares?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "circle",
+      "color": "green",
+      "x": 395,
+      "y": 73,
+      "size": 44
+    },
+    {
+      "shape": "square",
+      "color": "orange",
+      "x": 258,
+      "y": 266,
+      "size": 50
+    },
+    {
+      "shape": "square",
+      "color": "orange",
+      "x": 79,
+      "y": 302,
+      "size": 52
+    },
+    {
+      "shape": "square",
+      "color": "blue",
+      "x": 382,
+      "y": 347,
+      "size": 53
+    },
+    {
+      "shape": "square",
+      "color": "red",
+      "x": 328,
+      "y": 139,
+      "size": 49
+    }
+  ],
+  "ground_truth": "orange"
+}

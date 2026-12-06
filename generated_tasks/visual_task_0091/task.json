@@ -1,0 +1,72 @@
+{
+  "task_id": "visual_task_0091",
+  "category": "count",
+  "prompt": "How many squares are in the image?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "triangle",
+      "color": "blue",
+      "x": 267,
+      "y": 195,
+      "size": 51
+    },
+    {
+      "shape": "triangle",
+      "color": "blue",
+      "x": 242,
+      "y": 349,
+      "size": 51
+    },
+    {
+      "shape": "triangle",
+      "color": "yellow",
+      "x": 411,
+      "y": 132,
+      "size": 45
+    },
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 374,
+      "y": 391,
+      "size": 48
+    },
+    {
+      "shape": "circle",
+      "color": "red",
+      "x": 102,
+      "y": 144,
+      "size": 52
+    },
+    {
+      "shape": "triangle",
+      "color": "yellow",
+      "x": 430,
+      "y": 222,
+      "size": 48
+    },
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 311,
+      "y": 92,
+      "size": 43
+    },
+    {
+      "shape": "square",
+      "color": "orange",
+      "x": 226,
+      "y": 116,
+      "size": 38
+    },
+    {
+      "shape": "circle",
+      "color": "purple",
+      "x": 385,
+      "y": 302,
+      "size": 57
+    }
+  ],
+  "ground_truth": 3
+}

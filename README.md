@@ -1,26 +1,44 @@
-﻿# VisualBench AI
+# VisualBench AI
 
 ### Synthetic Visual Reasoning Task Factory & Evaluation Workbench
 
-VisualBench AI is a Python-based prototype for generating synthetic visual reasoning tasks, storing reference answers, packaging tasks into a Harbor-oriented directory structure, and evaluating model predictions.
+VisualBench AI is a Python-based prototype that generates synthetic visual reasoning tasks, creates ground-truth answers from scene metadata, exports tasks into a Harbor-oriented package structure, validates generated packages, and provides a dashboard for inspecting tasks and evaluating prediction files.
+
+Built for the **Innodata Frontier AI Hackathon 2026 — Track 2: Visual Task Factory**.
 
 ## Problem
 
-Visual reasoning systems need tasks with clear questions and verifiable answers. Manually creating and checking such tasks can be time-consuming.
+Visual reasoning systems need tasks with clear questions, unambiguous visual references, and verifiable answers. Creating and checking these tasks manually can be time-consuming.
 
-VisualBench AI explores an automated workflow for generating simple visual scenes and corresponding reasoning questions.
+VisualBench AI explores an automated pipeline for generating synthetic scenes, producing reasoning questions, deriving reference answers, and preparing structured task packages.
 
 ## Current Features
 
 - Synthetic image generation using Pillow.
-- Shape, colour, counting and spatial question categories.
+- Four task categories: counting, colour, shape-and-colour identification, and spatial reasoning.
 - Ground-truth answers derived from scene metadata.
-- JSON task records.
-- Harbor-oriented task directory exporter.
-- Structural validation of generated packages.
+- JSON task records and reference answers.
+- Harbor-oriented task package exporter.
+- Structural validation of exported packages.
 - Streamlit dashboard for task inspection.
 - CSV-based prediction evaluation.
 - Downloadable evaluation results.
+
+## Dataset
+
+The current production dataset contains **100 synthetic visual reasoning tasks**.
+
+| Task category | Number of tasks |
+|---|---:|
+| Spatial reasoning | 23 |
+| Counting | 24 |
+| Colour | 23 |
+| Shape and colour | 30 |
+| **Total** | **100** |
+
+Each generated task includes a visual image, task metadata, and a reference answer.
+
+The exporter produces 100 corresponding Harbor-oriented task packages.
 
 ## Architecture
 
@@ -28,10 +46,10 @@ VisualBench AI explores an automated workflow for generating simple visual scene
 Synthetic Scene Generator
           |
           v
-    Scene Metadata
+     Scene Metadata
           |
           v
-   Question Generator
+    Question Generator
           |
           v
   Ground-Truth Answers
@@ -42,10 +60,10 @@ Synthetic Scene Generator
    JSON Task Dataset    Harbor Exporter
           |                  |
           v                  v
-    Streamlit UI       Task Directories
+     Streamlit UI       Task Packages
           |
           v
-   CSV Predictions
+    CSV Predictions
           |
           v
    Accuracy Evaluator
@@ -53,130 +71,130 @@ Synthetic Scene Generator
           v
     Evaluation Report
 ```
-
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Python 3.11 | Core implementation |
-| Pillow | Synthetic image generation |
+| Python 3.11 | Core task generation and validation |
+| Pillow | Synthetic visual scene generation |
 | Click | Command-line interface |
-| Pandas | Evaluation and tabular data |
-| Streamlit | Interactive dashboard |
-| TOML / JSON | Task configuration and metadata |
-| Harbor | Intended task packaging and execution integration |
+| Pandas | Prediction and evaluation data handling |
+| Streamlit | Interactive benchmark dashboard |
+| TOML | Harbor task configuration |
+| Git and GitHub | Version control and project hosting |
 
 ## Getting Started
 
-### Requirements
+### 1. Clone the repository
 
-- Python 3.11
-- uv package manager
+```bash
+git clone https://github.com/y-sandhya/VisualBenchAI.git
+cd VisualBenchAI
+```
 
-Docker is required for container-based task execution. Harbor execution has not yet been verified in this prototype.
+### 2. Install dependencies
 
-### Install
-
-```powershell
+```bash
 uv sync
 ```
 
-### Generate visual tasks
+### 3. Generate visual reasoning tasks
 
-```powershell
-uv run python -m visualbench --count 10
+```bash
+uv run python -m visualbench --count 100 --output generated_tasks
 ```
 
-### Export task packages
+### 4. Export tasks to Harbor format
 
-```powershell
-uv run python -m visualbench.harbor_export
+```bash
+uv run python -m visualbench.harbor_export --input generated_tasks --output harbor_tasks
 ```
 
-### Validate generated packages
+### 5. Validate generated tasks
 
-```powershell
+```bash
 uv run python -m visualbench.validate
 ```
 
-### Launch dashboard
+### 6. Launch the dashboard
 
-```powershell
+```bash
 uv run streamlit run app.py
 ```
 
-Open `http://localhost:8501`.
-
 ## Task Categories
 
-| Category | Example |
-|---|---|
-| Counting | How many squares are in the image? |
-| Colour | How many objects are red? |
-| Shape and colour | What colour is one of the squares? |
-| Spatial | Is the square on the left of the square? |
+VisualBench AI currently supports four task categories:
+
+1. **Spatial reasoning:** Determine whether one uniquely identifiable object is to the left of another.
+2. **Counting:** Count objects belonging to a specified shape category.
+3. **Colour identification:** Count objects of a specified colour.
+4. **Shape and colour identification:** Identify the colour associated with a specified shape.
+
+Spatial questions use uniquely identifiable object descriptions to reduce ambiguity.
 
 ## Evaluation
 
-The dashboard accepts a CSV with these columns:
+The dashboard supports prediction-based evaluation using CSV files containing model predictions and reference answers.
 
-```csv
-task_id,answer
-visual_task_0001,yes
-visual_task_0002,yes
-```
+The current 100% demonstration result is a pipeline smoke test using reference answers. It is not an independently measured vision-model performance result.
 
-Predictions are matched with the reference answers using task IDs. The prototype reports the number of correct predictions and exact-match accuracy.
+## Validation Results
 
-The included demo predictions were generated from the reference answers. Their 100% accuracy is a pipeline smoke-test result, not an independent model benchmark.
+| Validation item | Result |
+|---|---:|
+| Generated production tasks | 100 |
+| Exported Harbor packages | 100 |
+| Structurally validated packages | 100 |
+| Structural validation failures | 0 |
+| Production dataset audit errors | 0 |
+
+The validation confirms the generated task files and Harbor package structure. Official Harbor container execution has not yet been verified.
 
 ## Project Status
 
 | Component | Status |
 |---|---|
-| Synthetic image generation | Implemented |
-| Question generation | Implemented |
-| Reference answer generation | Implemented |
-| JSON task storage | Implemented |
-| Harbor-oriented exporter | Prototype |
-| Structural validation | Passed for 10 generated tasks |
+| Synthetic task generation | Implemented |
+| Four visual reasoning categories | Implemented |
+| Spatial question ambiguity checks | Implemented |
+| Harbor package export | Implemented |
+| Structural validation | Passed |
 | Streamlit dashboard | Implemented |
-| CSV evaluation | Implemented |
-| Independent vision model evaluation | Not yet implemented |
-| Harbor container execution | Not yet verified |
+| Independent vision-model evaluation | Future work |
+| Harbor runtime execution | Not yet verified |
 
 ## Limitations and Future Work
 
-- Increase scene diversity and visual complexity.
-- Improve spatial reasoning question generation.
-- Add difficulty levels and more question categories.
+- Expand the dataset beyond the initial 100 production tasks.
+- Introduce more diverse visual scenes and object arrangements.
+- Add more complex spatial reasoning tasks.
+- Expand task categories and difficulty levels.
 - Integrate independent multimodal model predictions.
-- Support additional evaluation metrics.
-- Validate and execute tasks using the official Harbor runtime.
-- Expand the dataset beyond the initial 10 examples.
+- Add more comprehensive evaluation metrics.
+- Verify task execution in the official Harbor runtime.
 
 ## Reproducibility
 
-The generator uses deterministic random seeds based on task indices. Re-running the generator with the same implementation and task count reproduces the same scenes.
-
-## Author
-
-VisualBench AI — Innodata Frontier AI Hackathon 2026 prototype.
+The task generator supports repeatable generation through its task-generation logic and random seed handling. Generated task metadata and answer files are stored alongside each image to support inspection and evaluation.
 
 ## Dashboard Screenshots
 
 ### Task Explorer
-Browse generated visual reasoning tasks, inspect images, and view questions with their ground-truth answers.
 
 ![Task Explorer](docs/screenshots/task-explorer.png)
 
 ### Model Evaluation
-Upload prediction CSV files and evaluate model responses against reference answers.
 
 ![Model Evaluation](docs/screenshots/model-evaluation.png)
 
 ### Dataset Overview
-Explore task category distribution and the generated task manifest.
 
 ![Dataset Overview](docs/screenshots/dataset-overview.png)
 
+## Author
+
+**Sandhya Y**
+
+VisualBench AI — Innodata Frontier AI Hackathon 2026
+Track 2: Visual Task Factory

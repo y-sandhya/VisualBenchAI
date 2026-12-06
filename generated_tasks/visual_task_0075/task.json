@@ -1,0 +1,72 @@
+{
+  "task_id": "visual_task_0075",
+  "category": "spatial",
+  "prompt": "Is the red square to the left of the yellow triangle?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "triangle",
+      "color": "green",
+      "x": 390,
+      "y": 174,
+      "size": 48
+    },
+    {
+      "shape": "triangle",
+      "color": "red",
+      "x": 158,
+      "y": 376,
+      "size": 44
+    },
+    {
+      "shape": "circle",
+      "color": "blue",
+      "x": 237,
+      "y": 340,
+      "size": 58
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 424,
+      "y": 415,
+      "size": 38
+    },
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 264,
+      "y": 256,
+      "size": 53
+    },
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 71,
+      "y": 126,
+      "size": 44
+    },
+    {
+      "shape": "square",
+      "color": "red",
+      "x": 149,
+      "y": 222,
+      "size": 44
+    },
+    {
+      "shape": "triangle",
+      "color": "blue",
+      "x": 322,
+      "y": 349,
+      "size": 56
+    },
+    {
+      "shape": "triangle",
+      "color": "yellow",
+      "x": 328,
+      "y": 242,
+      "size": 53
+    }
+  ],
+  "ground_truth": "yes"
+}

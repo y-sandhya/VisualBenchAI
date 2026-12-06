@@ -1,0 +1,65 @@
+{
+  "task_id": "visual_task_0053",
+  "category": "spatial",
+  "prompt": "Is the yellow circle to the left of the purple square?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "circle",
+      "color": "yellow",
+      "x": 246,
+      "y": 166,
+      "size": 49
+    },
+    {
+      "shape": "circle",
+      "color": "purple",
+      "x": 368,
+      "y": 271,
+      "size": 45
+    },
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 343,
+      "y": 204,
+      "size": 48
+    },
+    {
+      "shape": "triangle",
+      "color": "green",
+      "x": 434,
+      "y": 253,
+      "size": 51
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 193,
+      "y": 301,
+      "size": 48
+    },
+    {
+      "shape": "circle",
+      "color": "red",
+      "x": 320,
+      "y": 430,
+      "size": 54
+    },
+    {
+      "shape": "circle",
+      "color": "red",
+      "x": 400,
+      "y": 131,
+      "size": 56
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 69,
+      "y": 394,
+      "size": 40
+    }
+  ],
+  "ground_truth": "yes"
+}

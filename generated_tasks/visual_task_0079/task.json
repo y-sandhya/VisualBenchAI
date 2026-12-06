@@ -1,0 +1,72 @@
+{
+  "task_id": "visual_task_0079",
+  "category": "color",
+  "prompt": "How many objects are blue?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "triangle",
+      "color": "orange",
+      "x": 294,
+      "y": 248,
+      "size": 41
+    },
+    {
+      "shape": "circle",
+      "color": "yellow",
+      "x": 83,
+      "y": 298,
+      "size": 51
+    },
+    {
+      "shape": "triangle",
+      "color": "orange",
+      "x": 262,
+      "y": 319,
+      "size": 38
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 295,
+      "y": 163,
+      "size": 52
+    },
+    {
+      "shape": "triangle",
+      "color": "red",
+      "x": 281,
+      "y": 435,
+      "size": 49
+    },
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 419,
+      "y": 181,
+      "size": 44
+    },
+    {
+      "shape": "circle",
+      "color": "purple",
+      "x": 311,
+      "y": 375,
+      "size": 57
+    },
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 101,
+      "y": 399,
+      "size": 47
+    },
+    {
+      "shape": "circle",
+      "color": "blue",
+      "x": 100,
+      "y": 151,
+      "size": 44
+    }
+  ],
+  "ground_truth": 1
+}

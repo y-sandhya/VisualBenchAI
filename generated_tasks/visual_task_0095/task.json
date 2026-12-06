@@ -1,0 +1,44 @@
+{
+  "task_id": "visual_task_0095",
+  "category": "spatial",
+  "prompt": "Is the blue triangle to the left of the purple circle?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "square",
+      "color": "green",
+      "x": 121,
+      "y": 65,
+      "size": 56
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 424,
+      "y": 423,
+      "size": 54
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 257,
+      "y": 230,
+      "size": 58
+    },
+    {
+      "shape": "triangle",
+      "color": "blue",
+      "x": 103,
+      "y": 269,
+      "size": 41
+    },
+    {
+      "shape": "circle",
+      "color": "purple",
+      "x": 198,
+      "y": 103,
+      "size": 55
+    }
+  ],
+  "ground_truth": "yes"
+}

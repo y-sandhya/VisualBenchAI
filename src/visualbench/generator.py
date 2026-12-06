@@ -1,4 +1,4 @@
-﻿import json
+import json
 import random
 from pathlib import Path
 
@@ -19,6 +19,7 @@ SHAPES = ["circle", "square", "triangle"]
 
 def draw_shape(draw, shape, color, x, y, size):
     half = size // 2
+
     if shape == "circle":
         draw.ellipse((x-half, y-half, x+half, y+half), fill=color)
     elif shape == "square":
@@ -28,8 +29,47 @@ def draw_shape(draw, shape, color, x, y, size):
         draw.polygon(points, fill=color)
 
 
+def describe_object(obj):
+    return f"{obj['color']} {obj['shape']}"
+
+
+def select_spatial_pair(objects):
+    # Only use descriptions that identify exactly one object.
+    descriptions = [describe_object(obj) for obj in objects]
+
+    unique_objects = [
+        obj for obj in objects
+        if descriptions.count(describe_object(obj)) == 1
+    ]
+
+    if len(unique_objects) < 2:
+        return None
+
+    # Prefer pairs with a clear horizontal separation.
+    pairs = [
+        (a, b)
+        for i, a in enumerate(unique_objects)
+        for b in unique_objects[i + 1:]
+        if abs(a["x"] - b["x"]) >= 90
+    ]
+
+    if pairs:
+        return random.choice(pairs)
+
+    # Fallback: use the pair with the greatest horizontal separation.
+    return max(
+        (
+            (a, b)
+            for i, a in enumerate(unique_objects)
+            for b in unique_objects[i + 1:]
+        ),
+        key=lambda pair: abs(pair[0]["x"] - pair[1]["x"])
+    )
+
+
 def create_task(index, output_dir):
     random.seed(index * 7919)
+
     image = Image.new("RGB", (512, 512), "white")
     draw = ImageDraw.Draw(image)
 
@@ -40,19 +80,23 @@ def create_task(index, output_dir):
         x = random.randint(65, 447)
         y = random.randint(65, 447)
 
-        # Keep objects separated so the scene remains readable.
         attempts = 0
-        while any((x-px)**2 + (y-py)**2 < 65**2 for px, py in positions) and attempts < 30:
+        while (
+            any((x-px)**2 + (y-py)**2 < 65**2 for px, py in positions)
+            and attempts < 30
+        ):
             x = random.randint(65, 447)
             y = random.randint(65, 447)
             attempts += 1
 
         positions.append((x, y))
+
         shape = random.choice(SHAPES)
         color_name = random.choice(list(COLORS))
         size = random.randint(38, 58)
 
         draw_shape(draw, shape, COLORS[color_name], x, y, size)
+
         objects.append({
             "shape": shape,
             "color": color_name,
@@ -76,19 +120,52 @@ def create_task(index, output_dir):
     elif question_type == "shape":
         target = random.choice(SHAPES)
         matching = [obj for obj in objects if obj["shape"] == target]
+
         if matching:
-            answer = matching[0]["color"]
-            question = f"What color is one of the {target}s?"
+            selected = random.choice(matching)
         else:
-            target = objects[0]["shape"]
-            answer = objects[0]["color"]
-            question = f"What color is one of the {target}s?"
+            selected = random.choice(objects)
+
+        answer = selected["color"]
+        question = f"What color is one of the {selected['shape']}s?"
 
     else:
-        left = min(objects, key=lambda obj: obj["x"])
-        right = max(objects, key=lambda obj: obj["x"])
-        answer = "yes" if left["x"] < right["x"] else "no"
-        question = f"Is the {left['shape']} on the left of the {right['shape']}?"
+        pair = select_spatial_pair(objects)
+
+        # If the scene has no two uniquely identifiable objects,
+        # generate a different task category instead.
+        if pair is None:
+            question_type = random.choice(["count", "color", "shape"])
+
+            if question_type == "count":
+                target = random.choice(SHAPES)
+                answer = sum(obj["shape"] == target for obj in objects)
+                question = f"How many {target}s are in the image?"
+
+            elif question_type == "color":
+                target = random.choice(list(COLORS))
+                answer = sum(obj["color"] == target for obj in objects)
+                question = f"How many objects are {target}?"
+
+            else:
+                question_type = "color"
+                target = random.choice(list(COLORS))
+                answer = sum(obj["color"] == target for obj in objects)
+                question = f"How many objects are {target}?"
+
+        else:
+            first, second = pair
+
+            # Randomize the order of the two references.
+            if random.choice([True, False]):
+                first, second = second, first
+
+            answer = "yes" if first["x"] < second["x"] else "no"
+
+            question = (
+                f"Is the {describe_object(first)} to the left of "
+                f"the {describe_object(second)}?"
+            )
 
     task_id = f"visual_task_{index:04d}"
     task_dir = output_dir / task_id
@@ -119,6 +196,7 @@ def create_task(index, output_dir):
 @click.option("--output", default="generated_tasks", show_default=True)
 def generate(count, output):
     """Generate synthetic visual reasoning tasks."""
+
     if count < 1 or count > 500:
         raise click.BadParameter("Choose a count between 1 and 500.")
 
@@ -127,7 +205,10 @@ def generate(count, output):
 
     for index in range(1, count + 1):
         task = create_task(index, output_dir)
-        print(f"[CREATED] {task['task_id']} | {task['category']} | {task['prompt']}")
+        print(
+            f"[CREATED] {task['task_id']} | "
+            f"{task['category']} | {task['prompt']}"
+        )
 
     print(f"\nSuccessfully generated {count} tasks in {output_dir.resolve()}")
 

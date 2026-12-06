@@ -1,0 +1,44 @@
+{
+  "task_id": "visual_task_0036",
+  "category": "spatial",
+  "prompt": "Is the yellow square to the left of the orange circle?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "triangle",
+      "color": "orange",
+      "x": 257,
+      "y": 340,
+      "size": 49
+    },
+    {
+      "shape": "square",
+      "color": "orange",
+      "x": 361,
+      "y": 442,
+      "size": 55
+    },
+    {
+      "shape": "circle",
+      "color": "orange",
+      "x": 297,
+      "y": 87,
+      "size": 41
+    },
+    {
+      "shape": "square",
+      "color": "yellow",
+      "x": 401,
+      "y": 381,
+      "size": 56
+    },
+    {
+      "shape": "triangle",
+      "color": "blue",
+      "x": 299,
+      "y": 400,
+      "size": 50
+    }
+  ],
+  "ground_truth": "no"
+}

@@ -1,0 +1,58 @@
+{
+  "task_id": "visual_task_0065",
+  "category": "color",
+  "prompt": "How many objects are red?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "circle",
+      "color": "green",
+      "x": 203,
+      "y": 121,
+      "size": 41
+    },
+    {
+      "shape": "circle",
+      "color": "yellow",
+      "x": 299,
+      "y": 241,
+      "size": 52
+    },
+    {
+      "shape": "square",
+      "color": "yellow",
+      "x": 166,
+      "y": 280,
+      "size": 53
+    },
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 255,
+      "y": 424,
+      "size": 53
+    },
+    {
+      "shape": "square",
+      "color": "green",
+      "x": 149,
+      "y": 405,
+      "size": 57
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 246,
+      "y": 303,
+      "size": 44
+    },
+    {
+      "shape": "square",
+      "color": "green",
+      "x": 357,
+      "y": 186,
+      "size": 38
+    }
+  ],
+  "ground_truth": 0
+}

@@ -1,0 +1,44 @@
+{
+  "task_id": "visual_task_0027",
+  "category": "spatial",
+  "prompt": "Is the orange triangle to the left of the red triangle?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 318,
+      "y": 395,
+      "size": 42
+    },
+    {
+      "shape": "triangle",
+      "color": "orange",
+      "x": 328,
+      "y": 110,
+      "size": 40
+    },
+    {
+      "shape": "circle",
+      "color": "green",
+      "x": 251,
+      "y": 134,
+      "size": 45
+    },
+    {
+      "shape": "triangle",
+      "color": "red",
+      "x": 108,
+      "y": 419,
+      "size": 58
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 178,
+      "y": 166,
+      "size": 40
+    }
+  ],
+  "ground_truth": "no"
+}

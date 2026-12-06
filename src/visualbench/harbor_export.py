@@ -73,17 +73,27 @@ COPY image.png /app/image.png
     (target / "tests" / "answer.txt").write_text(answer + "\n", encoding="utf-8")
     (target / "tests" / "test.sh").write_text('''#!/bin/sh
 set -eu
+
+REWARD_FILE="/logs/verifier/reward.txt"
+mkdir -p /logs/verifier
+
 if [ ! -f /app/answer.txt ]; then
-  echo "Missing /app/answer.txt"
-  exit 1
+    echo "0" > "$REWARD_FILE"
+    echo "FAIL: answer file missing" >&2
+    exit 1
 fi
-expected="$(cat /tests/answer.txt | tr -d '\\r\\n' | tr '[:upper:]' '[:lower:]')"
-actual="$(cat /app/answer.txt | tr -d '\\r\\n' | tr '[:upper:]' '[:lower:]')"
+
+expected="$(tr -d '\\r\\n' < /tests/answer.txt | tr '[:upper:]' '[:lower:]')"
+actual="$(tr -d '\\r\\n' < /app/answer.txt | tr '[:upper:]' '[:lower:]')"
+
 if [ "$actual" = "$expected" ]; then
-  echo "Correct answer"
-  exit 0
+    echo "1" > "$REWARD_FILE"
+    echo "PASS: correct answer"
+    exit 0
 fi
-echo "Incorrect answer"
+
+echo "0" > "$REWARD_FILE"
+echo "FAIL: incorrect answer" >&2
 exit 1
 ''', encoding="utf-8")
 

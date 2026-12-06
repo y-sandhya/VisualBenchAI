@@ -2,7 +2,7 @@
 
 Inspect the image at `/app/image.png` and answer the question below.
 
-**Question:** Is the circle on the left of the square?
+**Question:** Is the yellow square to the left of the orange circle?
 
 Write only your final answer to `/app/answer.txt`.
 For yes/no questions, write exactly `yes` or `no`.

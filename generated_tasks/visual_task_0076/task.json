@@ -1,0 +1,58 @@
+{
+  "task_id": "visual_task_0076",
+  "category": "spatial",
+  "prompt": "Is the blue circle to the left of the yellow circle?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "square",
+      "color": "yellow",
+      "x": 357,
+      "y": 153,
+      "size": 44
+    },
+    {
+      "shape": "square",
+      "color": "green",
+      "x": 264,
+      "y": 134,
+      "size": 49
+    },
+    {
+      "shape": "circle",
+      "color": "yellow",
+      "x": 259,
+      "y": 289,
+      "size": 47
+    },
+    {
+      "shape": "triangle",
+      "color": "green",
+      "x": 113,
+      "y": 168,
+      "size": 45
+    },
+    {
+      "shape": "circle",
+      "color": "orange",
+      "x": 220,
+      "y": 220,
+      "size": 58
+    },
+    {
+      "shape": "circle",
+      "color": "blue",
+      "x": 444,
+      "y": 316,
+      "size": 41
+    },
+    {
+      "shape": "triangle",
+      "color": "green",
+      "x": 357,
+      "y": 85,
+      "size": 51
+    }
+  ],
+  "ground_truth": "no"
+}

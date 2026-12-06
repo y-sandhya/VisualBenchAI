@@ -1,0 +1,65 @@
+{
+  "task_id": "visual_task_0011",
+  "category": "color",
+  "prompt": "How many objects are yellow?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 112,
+      "y": 174,
+      "size": 48
+    },
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 370,
+      "y": 240,
+      "size": 45
+    },
+    {
+      "shape": "circle",
+      "color": "orange",
+      "x": 445,
+      "y": 313,
+      "size": 47
+    },
+    {
+      "shape": "square",
+      "color": "green",
+      "x": 182,
+      "y": 96,
+      "size": 47
+    },
+    {
+      "shape": "circle",
+      "color": "red",
+      "x": 346,
+      "y": 367,
+      "size": 50
+    },
+    {
+      "shape": "triangle",
+      "color": "blue",
+      "x": 442,
+      "y": 235,
+      "size": 56
+    },
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 336,
+      "y": 86,
+      "size": 43
+    },
+    {
+      "shape": "triangle",
+      "color": "green",
+      "x": 281,
+      "y": 136,
+      "size": 48
+    }
+  ],
+  "ground_truth": 0
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "visual_task_0018",
+  "category": "color",
+  "prompt": "How many objects are green?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "square",
+      "color": "red",
+      "x": 367,
+      "y": 370,
+      "size": 55
+    },
+    {
+      "shape": "square",
+      "color": "yellow",
+      "x": 85,
+      "y": 253,
+      "size": 52
+    },
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 318,
+      "y": 272,
+      "size": 56
+    },
+    {
+      "shape": "square",
+      "color": "yellow",
+      "x": 156,
+      "y": 389,
+      "size": 45
+    },
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 253,
+      "y": 312,
+      "size": 55
+    },
+    {
+      "shape": "square",
+      "color": "red",
+      "x": 403,
+      "y": 97,
+      "size": 43
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 150,
+      "y": 307,
+      "size": 50
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 153,
+      "y": 187,
+      "size": 57
+    },
+    {
+      "shape": "circle",
+      "color": "red",
+      "x": 232,
+      "y": 439,
+      "size": 41
+    }
+  ],
+  "ground_truth": 0
+}

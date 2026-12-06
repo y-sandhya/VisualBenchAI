@@ -1,0 +1,51 @@
+{
+  "task_id": "visual_task_0084",
+  "category": "shape",
+  "prompt": "What color is one of the circles?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "square",
+      "color": "orange",
+      "x": 108,
+      "y": 336,
+      "size": 56
+    },
+    {
+      "shape": "square",
+      "color": "red",
+      "x": 368,
+      "y": 378,
+      "size": 41
+    },
+    {
+      "shape": "circle",
+      "color": "orange",
+      "x": 193,
+      "y": 316,
+      "size": 57
+    },
+    {
+      "shape": "square",
+      "color": "yellow",
+      "x": 381,
+      "y": 221,
+      "size": 53
+    },
+    {
+      "shape": "square",
+      "color": "orange",
+      "x": 262,
+      "y": 302,
+      "size": 58
+    },
+    {
+      "shape": "square",
+      "color": "blue",
+      "x": 112,
+      "y": 417,
+      "size": 45
+    }
+  ],
+  "ground_truth": "orange"
+}

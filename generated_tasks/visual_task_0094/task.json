@@ -1,0 +1,44 @@
+{
+  "task_id": "visual_task_0094",
+  "category": "spatial",
+  "prompt": "Is the yellow square to the left of the blue square?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "square",
+      "color": "yellow",
+      "x": 335,
+      "y": 416,
+      "size": 53
+    },
+    {
+      "shape": "circle",
+      "color": "blue",
+      "x": 106,
+      "y": 385,
+      "size": 58
+    },
+    {
+      "shape": "square",
+      "color": "blue",
+      "x": 132,
+      "y": 102,
+      "size": 53
+    },
+    {
+      "shape": "triangle",
+      "color": "yellow",
+      "x": 216,
+      "y": 431,
+      "size": 56
+    },
+    {
+      "shape": "square",
+      "color": "red",
+      "x": 313,
+      "y": 277,
+      "size": 40
+    }
+  ],
+  "ground_truth": "no"
+}

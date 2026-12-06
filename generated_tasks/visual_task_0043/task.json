@@ -1,0 +1,44 @@
+{
+  "task_id": "visual_task_0043",
+  "category": "color",
+  "prompt": "How many objects are purple?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "triangle",
+      "color": "green",
+      "x": 149,
+      "y": 162,
+      "size": 40
+    },
+    {
+      "shape": "triangle",
+      "color": "blue",
+      "x": 344,
+      "y": 112,
+      "size": 44
+    },
+    {
+      "shape": "square",
+      "color": "orange",
+      "x": 141,
+      "y": 379,
+      "size": 54
+    },
+    {
+      "shape": "triangle",
+      "color": "red",
+      "x": 305,
+      "y": 367,
+      "size": 49
+    },
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 190,
+      "y": 227,
+      "size": 47
+    }
+  ],
+  "ground_truth": 1
+}

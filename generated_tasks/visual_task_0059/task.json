@@ -1,0 +1,58 @@
+{
+  "task_id": "visual_task_0059",
+  "category": "color",
+  "prompt": "How many objects are orange?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "circle",
+      "color": "orange",
+      "x": 257,
+      "y": 95,
+      "size": 47
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 149,
+      "y": 354,
+      "size": 52
+    },
+    {
+      "shape": "circle",
+      "color": "red",
+      "x": 424,
+      "y": 413,
+      "size": 44
+    },
+    {
+      "shape": "square",
+      "color": "blue",
+      "x": 69,
+      "y": 289,
+      "size": 56
+    },
+    {
+      "shape": "triangle",
+      "color": "yellow",
+      "x": 231,
+      "y": 165,
+      "size": 42
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 332,
+      "y": 109,
+      "size": 52
+    },
+    {
+      "shape": "square",
+      "color": "yellow",
+      "x": 70,
+      "y": 178,
+      "size": 55
+    }
+  ],
+  "ground_truth": 1
+}

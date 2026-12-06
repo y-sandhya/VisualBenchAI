@@ -1,0 +1,72 @@
+{
+  "task_id": "visual_task_0041",
+  "category": "spatial",
+  "prompt": "Is the orange circle to the left of the orange triangle?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "triangle",
+      "color": "orange",
+      "x": 425,
+      "y": 232,
+      "size": 46
+    },
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 82,
+      "y": 337,
+      "size": 48
+    },
+    {
+      "shape": "square",
+      "color": "blue",
+      "x": 162,
+      "y": 153,
+      "size": 52
+    },
+    {
+      "shape": "square",
+      "color": "blue",
+      "x": 317,
+      "y": 379,
+      "size": 53
+    },
+    {
+      "shape": "circle",
+      "color": "orange",
+      "x": 225,
+      "y": 293,
+      "size": 45
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 344,
+      "y": 149,
+      "size": 53
+    },
+    {
+      "shape": "circle",
+      "color": "yellow",
+      "x": 422,
+      "y": 402,
+      "size": 45
+    },
+    {
+      "shape": "triangle",
+      "color": "green",
+      "x": 247,
+      "y": 414,
+      "size": 52
+    },
+    {
+      "shape": "circle",
+      "color": "red",
+      "x": 129,
+      "y": 82,
+      "size": 54
+    }
+  ],
+  "ground_truth": "yes"
+}

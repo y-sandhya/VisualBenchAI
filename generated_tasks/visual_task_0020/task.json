@@ -1,0 +1,51 @@
+{
+  "task_id": "visual_task_0020",
+  "category": "spatial",
+  "prompt": "Is the red square to the left of the green square?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "square",
+      "color": "green",
+      "x": 352,
+      "y": 297,
+      "size": 53
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 441,
+      "y": 264,
+      "size": 54
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 253,
+      "y": 286,
+      "size": 54
+    },
+    {
+      "shape": "circle",
+      "color": "purple",
+      "x": 254,
+      "y": 426,
+      "size": 44
+    },
+    {
+      "shape": "square",
+      "color": "red",
+      "x": 221,
+      "y": 155,
+      "size": 48
+    },
+    {
+      "shape": "circle",
+      "color": "purple",
+      "x": 74,
+      "y": 196,
+      "size": 48
+    }
+  ],
+  "ground_truth": "yes"
+}

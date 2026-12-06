@@ -1,0 +1,65 @@
+{
+  "task_id": "visual_task_0052",
+  "category": "count",
+  "prompt": "How many circles are in the image?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "square",
+      "color": "purple",
+      "x": 86,
+      "y": 111,
+      "size": 46
+    },
+    {
+      "shape": "triangle",
+      "color": "green",
+      "x": 130,
+      "y": 369,
+      "size": 47
+    },
+    {
+      "shape": "circle",
+      "color": "purple",
+      "x": 338,
+      "y": 374,
+      "size": 44
+    },
+    {
+      "shape": "circle",
+      "color": "green",
+      "x": 78,
+      "y": 254,
+      "size": 49
+    },
+    {
+      "shape": "triangle",
+      "color": "orange",
+      "x": 248,
+      "y": 210,
+      "size": 40
+    },
+    {
+      "shape": "circle",
+      "color": "blue",
+      "x": 143,
+      "y": 172,
+      "size": 50
+    },
+    {
+      "shape": "triangle",
+      "color": "red",
+      "x": 216,
+      "y": 132,
+      "size": 48
+    },
+    {
+      "shape": "circle",
+      "color": "red",
+      "x": 226,
+      "y": 398,
+      "size": 49
+    }
+  ],
+  "ground_truth": 4
+}

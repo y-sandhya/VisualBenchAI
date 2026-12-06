@@ -1,0 +1,44 @@
+{
+  "task_id": "visual_task_0012",
+  "category": "shape",
+  "prompt": "What color is one of the triangles?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "square",
+      "color": "green",
+      "x": 426,
+      "y": 379,
+      "size": 58
+    },
+    {
+      "shape": "circle",
+      "color": "green",
+      "x": 136,
+      "y": 204,
+      "size": 53
+    },
+    {
+      "shape": "square",
+      "color": "green",
+      "x": 347,
+      "y": 134,
+      "size": 50
+    },
+    {
+      "shape": "square",
+      "color": "orange",
+      "x": 273,
+      "y": 279,
+      "size": 58
+    },
+    {
+      "shape": "triangle",
+      "color": "orange",
+      "x": 121,
+      "y": 89,
+      "size": 56
+    }
+  ],
+  "ground_truth": "orange"
+}

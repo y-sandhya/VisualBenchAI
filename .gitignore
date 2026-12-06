@@ -14,3 +14,17 @@ demo_predictions.csv
 .env
 .env.*
 !.env.example
+
+# Python virtual environment
+.venv/
+
+# Local test datasets
+test_tasks/
+test_tasks_100/
+
+# Local audit and helper scripts
+audit_answers.py
+audit_dataset.py
+check_spatial.py
+final_audit.py
+fix_generator.py

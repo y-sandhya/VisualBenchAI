@@ -1,0 +1,51 @@
+{
+  "task_id": "visual_task_0100",
+  "category": "spatial",
+  "prompt": "Is the blue triangle to the left of the orange square?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "square",
+      "color": "orange",
+      "x": 305,
+      "y": 352,
+      "size": 50
+    },
+    {
+      "shape": "circle",
+      "color": "yellow",
+      "x": 180,
+      "y": 381,
+      "size": 43
+    },
+    {
+      "shape": "square",
+      "color": "red",
+      "x": 270,
+      "y": 217,
+      "size": 54
+    },
+    {
+      "shape": "triangle",
+      "color": "blue",
+      "x": 197,
+      "y": 446,
+      "size": 57
+    },
+    {
+      "shape": "triangle",
+      "color": "purple",
+      "x": 164,
+      "y": 270,
+      "size": 55
+    },
+    {
+      "shape": "circle",
+      "color": "yellow",
+      "x": 122,
+      "y": 429,
+      "size": 51
+    }
+  ],
+  "ground_truth": "yes"
+}

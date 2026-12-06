@@ -1,0 +1,51 @@
+{
+  "task_id": "visual_task_0024",
+  "category": "spatial",
+  "prompt": "Is the red triangle to the left of the red circle?",
+  "image": "image.png",
+  "objects": [
+    {
+      "shape": "circle",
+      "color": "green",
+      "x": 141,
+      "y": 80,
+      "size": 51
+    },
+    {
+      "shape": "circle",
+      "color": "green",
+      "x": 201,
+      "y": 177,
+      "size": 56
+    },
+    {
+      "shape": "circle",
+      "color": "red",
+      "x": 65,
+      "y": 348,
+      "size": 49
+    },
+    {
+      "shape": "triangle",
+      "color": "orange",
+      "x": 221,
+      "y": 432,
+      "size": 45
+    },
+    {
+      "shape": "square",
+      "color": "green",
+      "x": 396,
+      "y": 334,
+      "size": 39
+    },
+    {
+      "shape": "triangle",
+      "color": "red",
+      "x": 182,
+      "y": 334,
+      "size": 57
+    }
+  ],
+  "ground_truth": "no"
+}
