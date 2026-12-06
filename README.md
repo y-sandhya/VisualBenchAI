@@ -162,3 +162,21 @@ The generator uses deterministic random seeds based on task indices. Re-running 
 ## Author
 
 VisualBench AI — Innodata Frontier AI Hackathon 2026 prototype.
+
+## Dashboard Screenshots
+
+### Task Explorer
+Browse generated visual reasoning tasks, inspect images, and view questions with their ground-truth answers.
+
+![Task Explorer](docs/screenshots/task-explorer.png)
+
+### Model Evaluation
+Upload prediction CSV files and evaluate model responses against reference answers.
+
+![Model Evaluation](docs/screenshots/model-evaluation.png)
+
+### Dataset Overview
+Explore task category distribution and the generated task manifest.
+
+![Dataset Overview](docs/screenshots/dataset-overview.png)
+
